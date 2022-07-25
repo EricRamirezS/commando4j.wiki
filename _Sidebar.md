@@ -1,15 +1,15 @@
-# Overview
+# [Overview](https://github.com/EricRamirezS/commando4j/wiki)
 
-* Summary
-* Initializing the Command Engine
-* Creating the First Command
-* Make it Slash Command
-* Arguments
-* Command Constrains
-* Let's link everything
-* Languages
-* Download
-* Dependencies
+* [Summary](https://github.com/EricRamirezS/commando4j/wiki#summary)
+* [Initializing the Command Engine](https://github.com/EricRamirezS/commando4j/wiki#initializing-the-command-engine)
+* [Creating the First Command](https://github.com/EricRamirezS/commando4j/wiki#creating-the-first-command)
+* [Make it Slash Command](https://github.com/EricRamirezS/commando4j/wiki#make-it-slash-command)
+* [Arguments](https://github.com/EricRamirezS/commando4j/wiki#lets-get-serious)
+* [Command Constrains](https://github.com/EricRamirezS/commando4j/wiki#command-constrains)
+* [Let's link everything](https://github.com/EricRamirezS/commando4j/wiki#lets-link-everything)
+* [Languages](https://github.com/EricRamirezS/commando4j/wiki#languages)
+* [Download](https://github.com/EricRamirezS/commando4j/wiki#download)
+* [Dependencies](https://github.com/EricRamirezS/commando4j/wiki#dependencies)
 
 # CommandEngine
 
